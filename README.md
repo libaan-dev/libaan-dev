@@ -4,7 +4,7 @@ Incoming Bachelor of Computer and Information Sciences (Application Development)
 • 🔭 Currently building: A C# Habit & Study Tracker to manage university modules and daily routines
 • 🌱 Currently learning: C#, .NET, Object-Oriented Design, and Git workflows
 • 🎯 Long-term focus: Scalable systems architecture, cloud infrastructure, and technical leadership
-• 📫 Connect with me: LinkedIn
+• 📫 Connect with me: www.linkedin.com/in/zakhele-libaan-madonsela
 
 Tech Stack & Tools
 
