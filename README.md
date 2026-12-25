@@ -1,16 +1,13 @@
-## Hi there 👋
+Hi, I'm Zakhele 👋
 
-<!--
-**libaan-dev/libaan-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Incoming Bachelor of Computer and Information Sciences (Application Development) student at Emeris (starting 2027), transitioning from a high school IT background in Delphi into modern software engineering and cloud architecture.
+• 🔭 Currently building: A C# Habit & Study Tracker to manage university modules and daily routines
+• 🌱 Currently learning: C#, .NET, Object-Oriented Design, and Git workflows
+• 🎯 Long-term focus: Scalable systems architecture, cloud infrastructure, and technical leadership
+• 📫 Connect with me: LinkedIn
 
-Here are some ideas to get you started:
+Tech Stack & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Languages: C#, Delphi, SQL
+• Frameworks & Platforms: .NET
+• Developer Tools: Visual Studio, VS Code, Git, GitHub
